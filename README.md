@@ -1,4 +1,4 @@
-# Movie Review Sentiment Classifier using ALBERT
+# Movie Review Sentiment Classifier using ALBERT transformer
 
 This project is a sentiment analysis system that classifies movie reviews as either positive or negative using an ALBERT transformer model.
 
