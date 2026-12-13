@@ -50,3 +50,9 @@ movie-review-sentiment-albert/
 ├── transformers/      # ALBERT transformer source/model files
 ├── .gitignore
 └── README.md
+
+## Contributors
+
+- [Abdullah Mohamed](https://github.com/AbdullahMo0409)
+- [Kareem Ahmed](https://github.com/zahabyy)
+- [Aly Ayman](https://github.com/AlyAyman22)
